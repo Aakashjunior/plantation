@@ -1,6 +1,7 @@
-/* Reset (recommended) */
+
 * {
     box-sizing: border-box;
+
 }
 
 /* Header */
@@ -9,20 +10,42 @@ h1 {
     margin: 0;
 }
 
+h2{
+    color:white;
+}
+
 header {
     text-align: center;
     position: sticky;
     top: 0;
     background-color: green;
-    padding: 15px;
     z-index: 1000;
+    margin: 10px;
+   padding: 10px;
+   border-radius: 10px;
 }
 
-.nav-menu a {
-    text-decoration: none;
-    padding: 15px 25px;
+.nav-menu  {
+   
+    display: flex;
+    gap: 70px;
+  
     color: white;
-    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-menu a{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+}
+
+.search{
+   box-sizing: 200px;
+   width: 300px;
+   position:relative;
+   right: 2px;
+    left: 4px;
 }
 
 /* Main container */
@@ -31,33 +54,34 @@ header {
     flex-wrap: wrap;
     justify-content: space-around;
     margin-top: 40px;
+   
+   
 }
+
+
+/*image */
 
 /* Card with border image */
 .cc1 {
     text-align: center;
     padding: 29px;
     margin: 30px;
-
     border: 25px solid transparent;
-
     border-image-source: url("https://drive.google.com/thumbnail?id=1qQ-XVN-WVRgzRu2CgglPgToUaMuVhPNP&sz=w320-h240");
-    
     border-image-slice: 40;
     border-image-repeat: round; 
-
     border-radius: 20px;
-    background-color: white;
+    background-color: lightgreen;
     background-clip: padding-box;
-
+    color:white;
     transition: transform 0.3s ease;
+    
 }
-
 
 /* Image inside card */
 .cc1 img {
-    width: 350px;
-    height: 350px;
+    width: 250px;
+    height: 250px;
     border-radius: 15px;
     display: block;
     margin: auto;
@@ -65,27 +89,113 @@ header {
 }
 
 /* Hover effects */
-.cc1:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
-}
+
 
 .cc1:hover img {
     transform: scale(1.05);
 }
 
-/* Button */
-button {
-    margin-top: 15px;
-    padding: 10px 25px;
-    background-color: green;
+.menu-btn{
+    position: absolute;
+   text-align: center;
+    right: 20px;
+    font-size: 24px;
     color: white;
-    border: none;
-    border-radius: 8px;
     cursor: pointer;
-    font-size: 15px;
 }
 
-button:hover {
+.home-icon{
+  transition: transform 0.3s ease;
+    position: absolute;
+     right: 200px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+     
+}
+
+
+/* icon transation */
+.cart {
+  position: absolute;
+  right: 160px;
+  font-size: 26px;
+  color: white;
+  animation: moveCart 2s infinite;
+  cursor: pointer;
+}
+
+@keyframes moveCart {
+ 
+  50%  { transform: translateX(10px); } /* RIGHT */
+ 
+}
+
+.fa-box{
+    position: absolute;
+   text-align: center;
+   right: 120px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    
+}
+
+.fa-arrow-right-to-bracket{
+    position: absolute;
+   text-align: center;
+   right: 80px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+
+footer {
     background-color: darkgreen;
+    color: white;
+    margin-top: 40px;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+.footer-menu1{
+    display: flex;
+  
+    gap: 50px;
+    padding: 20px;
+    font-size: 18px;
+}
+.v-line {
+  width: 2px;
+  height: 500px;
+  background-color: white;
+}
+
+.footer-menu2{
+    display: flex;
+    cursor: pointer;
+  
+    gap: 50px;
+    padding: 20px;
+    font-size: 18px;
+}
+
+.footer-menu3{
+    position: absolute;
+    text-align: center;
+    right: 20px;
+    font-size: 18px;
+    padding: 20px;
+}
+
+.fa-circle-up{
+color: green;
+background-color: black;
+border-radius: 70px;
+position:fixed;
+right: 20px; 
+cursor: pointer;  
+font-size: 50px;
+bottom: 20px;
 }
